@@ -1,3 +1,23 @@
+### Use full form of words to name variables
+
+Reason:
+
+There are many ways a word can be abbreviated. Abbreviations save few characters at the cost of obscuring the scannability of the code.
+
+Using words in their full form brings closer to reading a natural language.
+
+Bad example:
+
+```js
+(err) => {};
+```
+
+Good example:
+
+```js
+(error) => {};
+```
+
 ### Use types to document parameters
 
 Do not use JSDoc to document parameters.
