@@ -1,4 +1,4 @@
-### Use types for parameter documentation
+### Use types to document parameters
 
 Do not use JSDoc to document parameters, e.g.
 
