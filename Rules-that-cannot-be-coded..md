@@ -1,6 +1,6 @@
 ### Use types to document parameters
 
-Do not use JSDoc to document parameters, e.g.
+Do not use JSDoc to document parameters.
 
 Bad example:
 
