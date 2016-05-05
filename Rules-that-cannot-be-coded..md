@@ -142,7 +142,7 @@ type TypeQuery = {
 
 #### Use assertive form to describe test cases
 
-A test case describes a specific event that it expects to be happen. BDD is not a collection of "should" or "must" assertions: BDD is a story of an event happening.
+BDD is not a collection of "should" or "must" assertions: BDD is a story. A test case describes a specific event that makes a story. Therefore:
 
 ```js
 # Good
