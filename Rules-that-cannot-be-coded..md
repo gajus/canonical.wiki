@@ -1,10 +1,10 @@
 ### Use a verb and a noun to name a function
 
-Reason:
+##### Reason
 
 A verb gives clear indication of an intent to make an action. A function name that consists of a verb and a noun makes reading code a lot more like reading nature language.
 
-#### Bad example
+##### Bad example
 
 ```js
 const precision = (value) => {
@@ -16,7 +16,7 @@ console.log(precision('1.123'));
 
 Just by looking at the `precision` value, I cannot tell whether precision is a value or a function used to derive the value.
 
-#### Good example
+##### Good example
 
 ```js
 const getPrecision = (value) => {
@@ -30,19 +30,19 @@ It is always clear that `getPrecision` is a function used to get a value.
 
 ### Use full form of words to name variables
 
-#### Reason
+##### Reason
 
 There are many ways a word can be abbreviated. Abbreviations save few characters at the cost of obscuring the scannability of the code.
 
 Using words in their full form brings closer to reading a natural language.
 
-#### Bad example
+##### Bad example
 
 ```js
 (err) => {};
 ```
 
-#### Good example
+##### Good example
 
 ```js
 (error) => {};
@@ -52,7 +52,7 @@ Using words in their full form brings closer to reading a natural language.
 
 Do not use JSDoc to document parameters.
 
-#### Bad example
+##### Bad example
 
 ```js
 // Runs PhantomJS process to convert/download PDF invoices.
@@ -62,7 +62,7 @@ Do not use JSDoc to document parameters.
 export default (query) => {
 ```
 
-#### Bad example
+##### Bad example
 
 ```js
 /**
@@ -73,7 +73,7 @@ export default (query) => {
 export default (query) => {
 ```
 
-#### Good example
+##### Good example
 
 ```js
 type TypeUrl = {
