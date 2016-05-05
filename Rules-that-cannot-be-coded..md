@@ -139,3 +139,19 @@ type TypeQuery = {
     urls: Array<TypeUrl>
 };
 ```
+
+#### Use assertive form to describe test cases
+
+A test case describes a specific event that it expects to be happen. BDD is not a collection of "should" or "must" assertions: BDD is a story of an event happening.
+
+```js
+# Good
+it('converts number to a string', () => {});
+it('removes accented characters', () => {});
+
+# Bad
+it('should convert number to a string', () => {});
+it('should remove accented characters', () => {});
+it('must convert number to a string', () => {});
+it('must remove accented characters', () => {});
+```
