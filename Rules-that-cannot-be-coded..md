@@ -1,4 +1,4 @@
-### Use a verb and a noun to name a function
+#### Use a verb and a noun to name a function
 
 ##### Reason
 
@@ -28,7 +28,43 @@ console.log(getPrecision('1.123'));
 
 It is always clear that `getPrecision` is a function used to get a value.
 
-### Use full form of words to name variables
+#### Order variable name components in a descending order of their scope
+
+When variable name includes meta information (e.g. type of the variable, constructor name) order parts of the variable in a descending order of their scope, e.g.
+
+##### Example 1
+
+```js
+# Good
+const fixtureOrderEvents = {};
+
+# Bad
+const orderEventsFixture = {};
+```
+
+`fixture` is the type of a variable. `orderEvents` is the contents of the value. Therefore the variable must be `fixtureOrderEvents`.
+
+You can recognize this pattern in NPM project naming, e.g.:
+
+* react
+* react-redux
+* react-redux-router
+
+##### Example 2
+
+```js
+# Good
+type TypeResultSearch = Object;
+
+# Bad
+type ResultSearch = Object;
+type TypeSearchResult = Object;
+type SearchResult = Object;
+```
+
+It is tempting to leave out `Type` out of the name of the variable entirely. At the time of the variable type declaration, it seems superfluous. However, in the context of the code, variable `ResultSearch` does not provide enough information about the purpose of the variable (it could be a constructor).
+
+#### Use full form of words to name variables
 
 ##### Reason
 
@@ -48,7 +84,7 @@ Using words in their full form brings closer to reading a natural language.
 (error) => {};
 ```
 
-### Use types to document parameters
+#### Use types to document parameters
 
 Do not use JSDoc to document parameters.
 
