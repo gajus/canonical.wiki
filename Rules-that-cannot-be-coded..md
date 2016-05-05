@@ -1,3 +1,33 @@
+### Use a verb and a noun to name a function
+
+Reason:
+
+A verb gives clear indication of an intent to make an action. A function name that consists of a verb and a noun makes reading code a lot more like reading nature language.
+
+Bad example:
+
+```js
+const precision = (value) => {
+    return (String(value).split('.')[1] || '').length;
+};
+
+console.log(precision('1.123'));
+```
+
+Just by looking at the `precision` value, I cannot tell whether precision is a value or a function used to derive the value.
+
+Good example:
+
+```js
+const getPrecision = (value) => {
+    return (String(value).split('.')[1] || '').length;
+};
+
+console.log(getPrecision('1.123'));
+```
+
+It is always clear that `getPrecision` is a function used to get a value.
+
 ### Use full form of words to name variables
 
 Reason:
